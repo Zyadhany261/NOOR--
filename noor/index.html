@@ -1,0 +1,128 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نور</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<meta name="theme-color" content="#031d1a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="نور">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#f3cf7a;--bg:#031d1a;--c:#0d3b34cc;--p:#fffaf0;--i:#173029}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{font:16px/1.7 Tajawal,sans-serif;color:#f4fbf6;min-height:100vh;background:var(--bg);padding:env(safe-area-inset-top) 14px calc(110px + env(safe-area-inset-bottom))}
+body:before{content:"";position:fixed;inset:-30%;z-index:-2;background:radial-gradient(circle at 30% 25%,#12806a88,transparent 35%),radial-gradient(circle at 70% 65%,#6b3f8a55,transparent 35%),radial-gradient(circle at 55% 15%,#d99a3d44,transparent 25%);animation:sky 18s ease-in-out infinite alternate}
+@keyframes sky{to{transform:translate(8%,6%) rotate(12deg)}}
+.st{position:fixed;width:3px;height:3px;border-radius:9px;background:#ffe9b0;box-shadow:0 0 8px 2px #ffd97a;z-index:-1;animation:tw 4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.1;transform:translateY(0)}50%{opacity:1;transform:translateY(-18px)}}
+main{max-width:760px;margin:auto}main>*{animation:in .6s backwards}main>:nth-child(2){animation-delay:.1s}main>:nth-child(n+3){animation-delay:.2s}@keyframes in{from{opacity:0;transform:translateY(20px)}}
+.hero{position:relative;height:320px;margin:18px auto 14px;max-width:420px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:22px;border-radius:210px 210px 28px 28px;border:2px solid var(--g);outline:1px solid #f3cf7a66;outline-offset:8px;background:linear-gradient(#0a4a40,#052b26);box-shadow:0 0 60px #f3cf7a33;overflow:hidden}
+.hero svg{position:absolute;top:35px;width:230px;fill:none;stroke:var(--g);opacity:.3;animation:spin 50s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+h1{position:relative;font:700 105px/1.5 'Aref Ruqaa',serif;background:linear-gradient(100deg,#d9a441 30%,#fffbe6 50%,#d9a441 70%) 0/250%;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #f3cf7a88);animation:sh 4s linear infinite}@keyframes sh{to{background-position:-250%}}
+.hero p{position:relative;font:19px/2 'Amiri Quran',serif}
+.lamp{position:absolute;top:0;width:2px;height:70px;background:var(--g);transform-origin:top;animation:sw 3.5s ease-in-out infinite alternate}.lamp:after{content:"";position:absolute;top:100%;left:-12px;width:26px;height:38px;border-radius:50% 50% 45% 45%;background:radial-gradient(#fff6c9,#f0a93a 60%,#8a4f12);box-shadow:0 0 30px 8px #ffbd4a77}
+@keyframes sw{from{transform:rotate(9deg)}to{transform:rotate(-9deg)}}
+h2{font:700 32px 'Aref Ruqaa',serif;color:var(--g);text-align:center;margin:18px 0}h2:after{content:"۞";display:block;font-size:18px;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+button,select,input{font:inherit;color:inherit;background:var(--c);border:1px solid #f3cf7a44;border-radius:14px;padding:9px 16px;cursor:pointer;transition:transform .25s,box-shadow .25s}option{background:#0d3b34}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 24px #f3cf7a33}button:active{transform:scale(.93)}:focus-visible{outline:2px solid var(--g)}
+.tile{height:135px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 21px 'Aref Ruqaa';border-radius:70px 70px 20px 20px;background:linear-gradient(160deg,var(--a,#14705e),#06302a);animation:in .6s backwards}
+.tile i{font-size:40px;font-style:normal;animation:fl 3s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-7px)}}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}input[type=search]{width:100%}
+.card{background:var(--c);border-radius:20px;padding:16px;margin:12px 0;border:1px solid #f3cf7a33;border-right:5px solid var(--g)}
+.q{background:var(--p);color:var(--i);font:26px/2.6 'Amiri Quran',serif;border-radius:24px;padding:22px 18px;text-align:justify;border:4px double #b8892e;box-shadow:0 0 0 6px #b8892e33,0 20px 50px #0008}
+.a{cursor:pointer;border-radius:8px;transition:.4s}.a.on{background:#ffd97a88}.a.hide{color:transparent;background:#b8892e33}.a b{color:#a07420;font-weight:400}
+.tag{display:inline-block;border-radius:20px;padding:0 14px;font-weight:700}
+nav{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom));left:10px;right:10px;max-width:520px;margin:auto;display:flex;justify-content:space-around;background:#08332cdd;backdrop-filter:blur(14px);border:1px solid #f3cf7a55;border-radius:30px;padding:6px;z-index:2}
+nav button{border:0;background:none;padding:4px 10px;font-size:13px;border-radius:22px}nav i{display:block;font-size:21px;font-style:normal}nav .on{background:var(--g);color:#173029;font-weight:700}
+progress{width:100%;height:16px;accent-color:var(--g)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style></head><body><main id="m"></main><audio id="au"></audio>
+<nav></nav><script>
+const $=s=>document.querySelector(s),m=$('#m'),au=$('#au');
+const get=(k,d)=>{try{return JSON.parse(localStorage[k])??d}catch(e){return d}},set=(k,v)=>{try{localStorage[k]=JSON.stringify(v)}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
+const API='https://api.alquran.cloud/v1/',cache={};
+const load=u=>cache[u]||(cache[u]=fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete cache[u];throw e}));
+const V={home:'الرئيسية',quran:'السور',mushaf:'المصحف',hifz:'الحفظ',khatma:'الختمة',hadith:'الأحاديث',azkar:'الأذكار',tam:'طمّنّي'};
+const I={home:'🕌',quran:'📖',mushaf:'📗',hifz:'🧠',khatma:'🌙',hadith:'📜',azkar:'📿',tam:'🤍'};
+for(let i=0;i<22;i++)document.body.insertAdjacentHTML('beforeend',`<span class="st" style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${Math.random()*4}s"></span>`);
+$('nav').innerHTML=['home','quran','mushaf','azkar','hadith'].map(k=>`<button data-k="${k}" onclick="go('${k}')"><i>${I[k]}</i>${V[k]}</button>`).join('');
+const go=h=>location.hash===('#'+h)?route():location.hash=h;
+const title=t=>`<h2>${t}</h2>`;
+let run=0;
+async function route(){const [v,a]=(location.hash.slice(1)||'home').split('-'),id=++run;au.pause();au.onended=null;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.k===v));scrollTo(0,0);
+m.innerHTML=title('جارٍ التحميل…');m.style.animation='none';m.offsetWidth;m.style.animation='';
+try{await (P[v]||P.home)(a,()=>id===run)}catch(e){if(id===run)m.innerHTML=title('تعذّر التحميل')+'<div class="row">تأكد من الإنترنت ثم <button onclick="route()">أعد المحاولة</button></div>'}}
+const star='<svg viewBox="-100 -100 200 200">'+[0,15,30,45,60,75].map(r=>`<rect x="-62" y="-62" width="124" height="124" transform="rotate(${r})"/>`).join('')+'<circle r="92"/></svg>';
+/* القرآن */
+const ayat=(l)=>'<div class="q">'+l.map((y,i)=>`<span class="a" id="a${i}">${esc(y.text)} <b>﴿${y.numberInSurah.toLocaleString('ar-EG')}﴾</b></span> `).join('')+'</div>';
+function player(l,hifz){let i=0,n=0;
+m.insertAdjacentHTML('beforeend',`<div class="row" style="position:sticky;bottom:65px;background:var(--bg);padding:8px;border-radius:14px">
+<button id="pl">▶ استمع</button><select id="rc"><option value="128/ar.alafasy">العفاسي</option><option value="128/ar.husary">الحصري</option><option value="128/ar.minshawi">المنشاوي</option></select>
+<select id="rp">${[1,3,5,10].map(x=>`<option value="${x}">تكرار ${x}</option>`)}</select></div>`);
+const play=()=>{au.src=`https://cdn.islamic.network/quran/audio/${$('#rc').value}/${l[i].number}.mp3`;au.play();
+document.querySelectorAll('.a').forEach((e,j)=>e.classList.toggle('on',j===i));$('#a'+i).scrollIntoView({block:'center',behavior:'smooth'});$('#pl').textContent='⏸ إيقاف'};
+au.onended=()=>{if(++n<+$('#rp').value)return play();n=0;if(++i<l.length)play();else{i=0;$('#pl').textContent='▶ استمع'}};
+$('#pl').onclick=()=>{if(au.paused)play();else{au.pause();$('#pl').textContent='▶ استمع'}};
+l.forEach((y,j)=>$('#a'+j).onclick=e=>{if(hifz&&e.target.closest('.a').classList.contains('hide'))return e.target.closest('.a').classList.remove('hide');i=j;n=0;play()})}
+async function list(to,ok){const d=(await load(API+'surah')).data;if(!ok())return;const done=get('done',[]);
+m.innerHTML=title(to==='hifz'?'الحفظ والتسميع':'سور القرآن')+'<input type="search" id="s" placeholder="ابحث باسم السورة أو رقمها"><div class="grid" id="l" style="margin-top:12px"></div>';
+const n=t=>t.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,'').replace(/[أإآٱ]/g,'ا');
+const draw=()=>{const q=n($('#s').value);$('#l').innerHTML=d.filter(s=>n(s.name).includes(q)||String(s.number)===q).map(s=>`<button onclick="go('${to}-${s.number}')">${s.number}. ${s.name}${done.includes(s.number)?' ✅':''}<br><small>${s.numberOfAyahs} آية</small></button>`).join('')};$('#s').oninput=draw;draw()}
+async function surah(num,hifz,ok){const d=(await load(API+`surah/${+num}/quran-uthmani`)).data;if(!ok())return;
+m.innerHTML=title(d.name)+(hifz?'<p class="row">اسمع وكرّر، ثم اضغط «سمّع» واقرأ من حفظك، واضغط على الآية لتظهرها.</p><div class="row"><button id="h">🙈 سمّع</button><button id="f">أول كلمة</button><button id="ok">✅ حفظتها</button></div>':'')+ayat(d.ayahs);
+player(d.ayahs,hifz);if(!hifz)return;const all=()=>document.querySelectorAll('.a');
+$('#h').onclick=()=>all().forEach(e=>e.classList.toggle('hide'));
+$('#f').onclick=()=>{const e=$('.a.hide');if(e)alert(e.textContent.split(' ').slice(0,2).join(' '))};
+$('#ok').onclick=()=>{set('done',[...new Set([...get('done',[]),+num])]);$('#ok').textContent='✅ تم، بارك الله فيك'}}
+const P={
+home(){const b=get('mark'),C=['#14705e','#7a4a9a','#1c6a8c','#9a6a22','#8c3b4a','#3d7a3a','#2a7f86'];m.innerHTML=`<div class="hero">${star}<span class="lamp" style="right:22%"></span><span class="lamp" style="left:22%;height:95px;animation-delay:-2s"></span><h1>نُور</h1><p>﴿ اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ﴾</p></div>${b?`<div class="row"><button onclick="go('mushaf-${b}')">🔖 أكمل من صفحة ${b}</button></div>`:''}<div class="grid">${Object.entries(V).slice(1).map(([k,t],i)=>`<button class="tile" style="--a:${C[i]};animation-delay:${i*.1}s" onclick="go('${k}')"><i>${I[k]}</i>${t}</button>`).join('')}</div>`},
+quran:(a,ok)=>a?surah(a,false,ok):list('quran',ok),
+hifz:(a,ok)=>a?surah(a,true,ok):list('hifz',ok),
+async mushaf(a,ok){const p=Math.min(604,Math.max(1,+a||get('mark',1)));const d=(await load(API+`page/${p}/quran-uthmani`)).data;if(!ok())return;
+m.innerHTML=title([...new Set(d.ayahs.map(y=>y.surah.name))].join('، '))+`<div class="row"><button onclick="go('mushaf-${p-1}')">السابقة</button><input id="pg" type="number" min="1" max="604" value="${p}" style="width:80px"><button onclick="go('mushaf-${p+1}')">التالية</button><button id="bm">${get('mark')===p?'🔖 علامتك هنا':'ضع علامة'}</button></div>`+ayat(d.ayahs);
+player(d.ayahs);$('#pg').onchange=e=>go('mushaf-'+e.target.value);$('#bm').onclick=()=>{set('mark',p);$('#bm').textContent='🔖 علامتك هنا'}},
+khatma(){const k=get('kh');if(!k){m.innerHTML=title('ختمة جديدة')+'<div class="row">في كم يوم؟ <input id="d" type="number" min="1" value="30" style="width:90px"><button id="st">ابدأ الختمة</button></div>';
+$('#st').onclick=()=>{const days=Math.max(1,Math.floor(+$('#d').value)||30);set('kh',{days,start:Date.now(),read:0});route()};return}
+const day=Math.floor((new Date().setHours(0,0,0,0)-new Date(k.start).setHours(0,0,0,0))/864e5),left=Math.max(1,k.days-day),n=Math.min(604-k.read,Math.ceil((604-k.read)/left));
+m.innerHTML=title('ختمتك')+`<div class="card"><progress max="604" value="${k.read}"></progress><p>قرأت ${k.read} من 604 صفحة، والباقي ${left} يوم.</p><p>${n?`وِردك القادم: من صفحة ${k.read+1} إلى ${k.read+n}`:'🎉 ختمت القرآن، تقبّل الله منك'}</p></div><div class="row">${n?`<button onclick="go('mushaf-${k.read+1}')">اقرأ الورد</button><button id="ok">أتممت الورد</button>`:''}<button id="rs">ختمة جديدة</button></div>`;
+if(n)$('#ok').onclick=()=>{k.read+=n;set('kh',k);route()};$('#rs').onclick=()=>{if(confirm('تبدأ من جديد؟')){set('kh',null);route()}}},
+async azkar(a,ok){const d=await load('https://raw.githubusercontent.com/rn0x/Adhkar-json/main/adhkar.json');if(!ok())return;
+if(a==null){m.innerHTML=title('الأذكار والأدعية')+'<input type="search" id="s" placeholder="ابحث: النوم، السفر، الهم…"><div class="grid" id="l" style="margin-top:12px"></div>';
+const draw=()=>$('#l').innerHTML=d.map((c,i)=>c.category.includes($('#s').value)?`<button onclick="go('azkar-${i}')">${esc(c.category)}</button>`:'').join('');$('#s').oninput=draw;return draw()}
+const c=d[a];m.innerHTML=title(esc(c.category))+c.array.map(z=>`<div class="card"><p style="font-size:20px">${esc(z.text)}</p><div class="row"><button data-n="${z.count||1}">${z.count||1}</button></div></div>`).join('');
+m.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const n=b.dataset.n-1;b.dataset.n=Math.max(0,n);b.textContent=n>0?n:'✓';navigator.vibrate?.(30)})},
+async tam(a,ok){
+const F=[['قلقان خايف خوف قلق توتر متوتر','13:28 65:3 3:173',['عجبا لأمر المؤمن','انا عند ظن عبدي']],
+['حزين زعلان حزن مكسور فراق مات','9:40 2:216 12:86',['ما يصيب المسلم','عجبا لأمر المؤمن']],
+['مخنوق مضايق متضايق ضيق هم تعبان ضغط','94:5 94:6 2:286',['ما يصيب المسلم','انا عند ظن عبدي']],
+['وحيد لوحدي وحده','50:16 2:186 57:4',['انا عند ظن عبدي','اقرب ما يكون العبد']],
+['ذنب ذنوب معصيه توبه ندمان غلطت','39:53 4:110 2:222',['اشد فرحا بتوبه','يبسط يده بالليل']],
+['غضب غضبان عصبي متعصب متنرفز','3:134 41:34',['لا تغضب','ليس الشديد بالصرعه']],
+['فلوس رزق دين ديون شغل فقر','65:2 65:3 11:6',['انظروا الى من','ليس الغنى عن كثره']],
+['مريض مرض عيان وجع','26:80 21:83 17:82',['ما يصيب المسلم','ما انزل الله داء']],
+['فشل فشلت محبط يائس احباط','12:87 93:3 93:5',['المؤمن القوي','عجبا لأمر المؤمن']],
+['امتحان مذاكره دراسه كليه نتيجه','20:25 20:114 18:30',['المؤمن القوي','من سلك طريقا']]];
+const N=t=>t.replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+m.innerHTML=title('طمّنّي')+'<input type="search" id="s" placeholder="اكتب اللي حاسس بيه… مثلاً: أنا مخنوق"><div class="row">'+['قلقان','حزين','مخنوق','وحيد','ذنب','غضبان','رزق','مريض','محبط','امتحان'].map(w=>`<button data-w="${w}">${w}</button>`).join('')+'<button id="go">طمّنّي</button></div><div id="r"></div>';
+let seq=0;const show=async()=>{const q=N($('#s').value),my=++seq,r=$('#r');if(!q.trim())return;
+const danger=/انتحر|انتحار|اموت|الموت|موت نفسي|اقتل نفسي|انهي حياتي|اذي نفسي|ااذي|اعور نفسي|مش عايز اعيش|مش عاوز اعيش|مش قادر اكمل/.test(q);
+const help=danger?'<div class="card"><b>حياتك غالية، ومينفعش تبقى لوحدك دلوقتي.</b><p>كلّم حد قريب منك حالاً وقوله يقعد معاك. في مصر: الخط الساخن للصحة النفسية <a style="color:var(--g)" href="tel:16328">16328</a> أو <a style="color:var(--g)" href="tel:08008880700">08008880700</a>. ولو في خطر دلوقتي اتصل بالإسعاف <a style="color:var(--g)" href="tel:123">123</a>.</p></div>':'';
+const f=danger?['','4:29 39:53 94:5',[]]:F.find(x=>x[0].split(' ').some(w=>q.includes(N(w))))||['','13:28 94:5 2:186',['ما يصيب المسلم','انا عند ظن عبدي']];
+r.innerHTML=help+'<p class="row">جارٍ التحميل…</p>';
+try{const v=await Promise.all(f[1].split(' ').map(x=>load(API+`ayah/${x}/quran-uthmani`)));if(!ok()||my!==seq)return;
+r.innerHTML=help+v.map(({data:y})=>`<div class="q" style="margin:18px 6px">${esc(y.text)}<br><small>${esc(y.surah.name)}، آية ${y.numberInSurah}</small></div>`).join('')+'<div id="hd"></div>';
+for(const b of ['bukhari','muslim']){if(!f[2].length)break;const d=(await load(`https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-${b}.min.json`)).hadiths;if(!ok()||my!==seq)return;
+f[2]=f[2].filter(p=>{const x=d.find(z=>N(z.text).includes(N(p)));if(x)$('#hd').insertAdjacentHTML('beforeend',`<div class="card"><p style="font-size:19px">${esc(x.text)}</p><small>${b==='muslim'?'صحيح مسلم':'صحيح البخاري'}، رقم ${x.hadithnumber}</small></div>`);return !x})}
+}catch(e){if(my===seq)r.innerHTML=help+'<p class="row">تعذّر التحميل، تأكد من الإنترنت وحاول تاني.</p>'}};
+$('#go').onclick=show;$('#s').onkeydown=e=>{if(e.key==='Enter')show()};
+m.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{$('#s').value=b.dataset.w;show()})},
+async hadith(a,ok){const B={nawawi:'الأربعون النووية',bukhari:'صحيح البخاري',muslim:'صحيح مسلم',abudawud:'سنن أبي داود',tirmidhi:'جامع الترمذي',nasai:'سنن النسائي',ibnmajah:'سنن ابن ماجه'};
+if(!a){m.innerHTML=title('كتب الحديث')+'<div class="grid">'+Object.entries(B).map(([k,t])=>`<button class="tile" onclick="go('hadith-${k}')">${t}</button>`).join('')+'</div>';return}
+const d=(await load(`https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-${a}.min.json`)).hadiths.filter(h=>h.text);if(!ok())return;
+const T={s:['صحيح','#1f8a4c','ثبت بسند متصل برواة عدول ضابطين، بلا شذوذ ولا علة. يُحتج به.'],h:['حسن','#2f7fb0','مقبول ويُحتج به، وضبط بعض رواته أقل من رواة الصحيح.'],d:['ضعيف','#c0661c','لم يستوفِ شروط القبول. لا يُجزم بنسبته للنبي ﷺ ولا تُبنى عليه الأحكام.'],w:['موضوع','#b3261e','مكذوب على النبي ﷺ. لا يجوز نشره إلا لبيان كذبه.'],u:['غير محدد','#666','لا يوجد حكم في المصدر. ارجع لأهل العلم قبل نقله.']};
+const grade=h=>{if(a==='bukhari'||a==='muslim')return['s','في أحد الصحيحين'];const g=h.grades?.find(x=>/Albani/.test(x.name))||h.grades?.[0];if(!g)return['u',''];const t=g.grade.toLowerCase();
+return[/maud|mawd|fabric/.test(t)?'w':/daif|da'if|munkar|shadh/.test(t)?'d':/hasan/.test(t)?'h':/sahih/.test(t)?'s':'u',(/Albani/.test(g.name)?'حكم الألباني':'حكم '+g.name)+': '+g.grade]};
+m.innerHTML=title(B[a])+`<input type="search" id="s" placeholder="ابحث بكلمة (بدون تشكيل)"><div class="row"><select id="f"><option value="">كل الدرجات</option>${Object.entries(T).map(([k,t])=>`<option value="${k}">${t[0]}</option>`)}</select></div><div id="l"></div><div class="row"><button id="more">المزيد</button></div>`;
+const n=t=>t.replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا');let max=20;
+const draw=()=>{const q=n($('#s').value),f=$('#f').value,r=d.filter(h=>(!f||grade(h)[0]===f)&&(!q||n(h.text).includes(q)));
+$('#l').innerHTML=r.slice(0,max).map(h=>{const [k,w]=grade(h);return`<div class="card"><span class="tag" style="background:${T[k][1]}">${T[k][0]}</span> <small>رقم ${h.hadithnumber}</small><p style="font-size:19px">${esc(h.text)}</p><small>${T[k][2]}<br>${esc(w)}</small></div>`}).join('')||'لا توجد نتائج';$('#more').hidden=r.length<=max};
+$('#s').oninput=$('#f').onchange=()=>{max=20;draw()};$('#more').onclick=()=>{max+=20;draw()};draw()}};
+onhashchange=route;route();navigator.serviceWorker?.register('sw.js');
+</script></body></html>
